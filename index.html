@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Android interceptor · ×共生科技和惜依制作出品 — 官方下载</title>
+<title>Android interceptor · ×共生科技 — 官方下载</title>
 <meta name="description" content="Android interceptor（Android）与 Full Computer Interception（Windows）官方站点：直接下载安装包、源码包，功能说明与常见问题。" />
 <link rel="icon" href="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JKAtbtgjYogoHxx8JmscBg5mnDh" />
 <link rel="preconnect" href="https://miaoda.feishu.cn" />
@@ -295,6 +295,60 @@ details summary {
 html { scroll-behavior: auto; }
     * { transition: none !important; }
   }
+
+  /* ---------- 免费声明 ---------- */
+  .free-banner {
+    margin: 8px 0 0;
+    border: 1px solid #FFE0B2;
+    background: linear-gradient(180deg, #FFF8EC, #FFFDF7);
+    border-radius: var(--radius);
+    padding: 22px 24px;
+    display: flex; gap: 18px; align-items: flex-start;
+  }
+  .free-banner .free-icon {
+    flex: 0 0 auto; width: 42px; height: 42px; border-radius: 50%;
+    background: #FFF0D6; color: #B25E00; display: grid; place-items: center;
+    font-size: 20px; font-weight: 700;
+  }
+  .free-banner h3 { margin: 0 0 6px; font-size: 18px; letter-spacing: .2px; }
+  .free-banner h3 em { font-style: normal; color: #B25E00; }
+  .free-banner p { margin: 0; font-size: 14px; color: var(--dim); }
+  .free-banner ul { margin: 10px 0 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+  .free-banner li { font-size: 13.5px; color: var(--text); display: flex; gap: 8px; align-items: flex-start; }
+  .free-banner li b { color: #B25E00; }
+.free-banner li::before { content: "·"; color: #B25E00; font-weight: 700; }
+  .free-tagline {
+    margin-top: 12px; font-size: 13px; color: #8A4B00;
+    background: #FFF3DE; border-radius: 10px; padding: 8px 12px; display: inline-block;
+  }
+  @media (max-width: 640px) {
+    .free-banner { flex-direction: column; gap: 12px; padding: 18px; }
+  }
+
+  /* ---------- 使用提示卡 ---------- */
+  .tip-card {
+    margin-top: 18px;
+    border: 1px solid #D7E3F7;
+    background: var(--surface-2);
+    border-radius: var(--radius);
+    padding: 20px 22px;
+  }
+  .tip-card h4 {
+    margin: 0 0 4px; font-size: 15.5px; letter-spacing: .2px;
+    display: flex; align-items: center; gap: 8px;
+  }
+  .tip-card h4 span.badge {
+    font-size: 11.5px; font-weight: 700; color: var(--accent-deep);
+    background: var(--accent-weak); border-radius: 999px; padding: 2px 9px;
+  }
+  .tip-card ol { margin: 10px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+  .tip-card li { font-size: 13.5px; color: var(--text); }
+  .tip-card li b { color: var(--accent-deep); }
+.tip-card .tip-foot { margin-top: 12px; font-size: 12.5px; color: var(--dim); }
+  .tip-card code {
+    font-family: var(--mono); font-size: 12.5px;
+    background: #EEF2F9; border-radius: 6px; padding: 1px 5px;
+  }
 </style>
 </head>
 <body>
@@ -303,11 +357,12 @@ html { scroll-behavior: auto; }
   <div class="wrap top-inner">
     <a class="logo" href="#top">
       <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JKAtbtgjYogoHxx8JmscBg5mnDh" alt="Android interceptor 图标" />
-      <span class="logo-text"><b>Android interceptor</b><span>×共生科技和惜依制作出品 · 全设备拦截</span></span>
+      <span class="logo-text"><b>Android interceptor</b><span>×共生科技 · 全设备拦截</span></span>
     </a>
     <nav class="top-nav">
       <a href="#platform">双端</a>
       <a href="#features">功能</a>
+      <a href="#free">全免费</a>
       <a href="#shake">摇一摇清理</a>
       <a href="#shortcut">快捷键</a>
       <a href="#brute">暴力模式</a>
@@ -319,7 +374,6 @@ html { scroll-behavior: auto; }
     <a class="top-cta" href="#download">下载</a>
   </div>
 </header>
-
 <main id="top">
   <!-- ========== Hero ========== -->
   <section class="hero">
@@ -327,10 +381,10 @@ html { scroll-behavior: auto; }
       <div>
         <div class="eyebrow">
           <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JKAtbtgjYogoHxx8JmscBg5mnDh" alt="" />
-×共生科技和惜依制作出品 · ANDROID 1.0.35 / WINDOWS 1.0.0
+          ×共生科技 · ANDROID 1.0.35 / WINDOWS 1.0.0
         </div>
         <h1>Android interceptor</h1>
-        <p class="hero-sub">手机上用它，电脑上用 Full Computer Interception（全程免费，无需任何卡密和VIP，网上需要的均为假）</p>
+        <p class="hero-sub">手机上用它，电脑上用 Full Computer Interception</p>
         <p class="hero-desc">
           同一套拦截思路的两个端：<b>Android interceptor</b> 用本地 DNS 过滤挡广告域名、跳过开屏、管控敏感权限与风险行为；
           Windows 端 <b>Full Computer Interception</b> 把广告、统计、开屏域名写进 hosts，顺带管理开机启动项和网络连接。
@@ -342,12 +396,12 @@ html { scroll-behavior: auto; }
             下载 Android 版
           </a>
           <a class="btn btn-ghost" href="#download">下载 Windows 版</a>
-        </div>
+</div>
         <div class="hero-meta">
           <span><i class="dot"></i>Android 1.0.35 · 206 MB</span>
           <span><i class="dot"></i>Windows 1.0.0 · 110 MB</span>
           <span><i class="dot"></i>源码公开</span>
-</div>
+        </div>
       </div>
 
       <div class="visual">
@@ -366,8 +420,8 @@ html { scroll-behavior: auto; }
           <div class="hosts-body">
             <div class="hosts-row"><span class="ip">0.0.0.0</span><span class="dom">pagead2.googlesyndication.com</span><span class="tag">BLOCK</span></div>
             <div class="hosts-row"><span class="ip">0.0.0.0</span><span class="dom">www.google-analytics.com</span><span class="tag">BLOCK</span></div>
-            <div class="hosts-row"><span class="ip">0.0.0.0</span><span class="dom">app-measurement.com</span><span class="tag">BLOCK</span></div>
-<div class="hosts-row"><span class="ip">0.0.0.0</span><span class="dom">gdt.qq.com</span><span class="tag">BLOCK</span></div>
+<div class="hosts-row"><span class="ip">0.0.0.0</span><span class="dom">app-measurement.com</span><span class="tag">BLOCK</span></div>
+            <div class="hosts-row"><span class="ip">0.0.0.0</span><span class="dom">gdt.qq.com</span><span class="tag">BLOCK</span></div>
             <div class="hosts-row"><span class="ip">0.0.0.0</span><span class="dom">ad.xiaomi.com</span><span class="tag">BLOCK</span></div>
           </div>
           <div class="hosts-foot">以上为内置域名库中的真实条目，写入范围由你在软件内勾选类别决定。</div>
@@ -377,6 +431,27 @@ html { scroll-behavior: auto; }
   </section>
 
   <!-- ========== 双端 ========== -->
+
+  <!-- ========== 免费声明 ========== -->
+  <section class="section" id="free" style="padding-top:26px">
+    <div class="wrap">
+      <div class="free-banner">
+        <div class="free-icon">¥0</div>
+        <div>
+          <h3>这个应用<em>完全免费</em>，一直免费</h3>
+          <p>没有内购、没有会员、没有激活码、没有「永久版」，也没有任何授权代理。下载即用全部功能，不联网验证、不看广告解锁。</p>
+          <ul>
+            <li><b>网上卖的都是假的</b>：闲鱼、拼多多、淘宝、各类「软件库」里标价出售的本应用、代装服务、所谓破解版，全部与本项目无关，收你的钱不会给你任何东西。</li>
+<li><b>不要买任何「授权」</b>：本应用不存在付费授权、序列号、卡密；有人让你付款换激活码，直接当诈骗处理。</li>
+            <li><b>唯一官方入口就是本页</b>：安装包与源码只从这里下载，任何第三方网盘、群文件、公众号转存的版本都可能被改包加后门。</li>
+            <li><b>已经被收过钱</b>：立刻在支付平台申请退款并举报卖家，保留聊天与转账记录；本页面可作为「官方从未收费」的凭证。</li>
+          </ul>
+          <div class="free-tagline">一句话记住：要钱的就是假的，本应用一分钱都不用花。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="section" id="platform">
     <div class="wrap">
       <div class="section-head">
@@ -392,17 +467,17 @@ html { scroll-behavior: auto; }
               <h3>Android interceptor</h3>
             </div>
             <span class="plat-ver">v1.0.35</span>
-</div>
+          </div>
           <div class="plat-ver">arm64-v8a / armeabi-v7a · minSdk 26 · 206 MB</div>
-          <ul>
+<ul>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 5 5L20 7"/></svg>本地 DNS 过滤：自建应答、多路上游兜底，按域名拦广告</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 5 5L20 7"/></svg>开屏跳过、敏感权限管控、风险行为拦截与锁机救援</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 5 5L20 7"/></svg>内置输入法：40 万词条拼音、1914 个 emoji、键盘内 AI</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 5 5L20 7"/></svg>离线语音：中英双语流式模型，独立进程本地识别</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 5 5L20 7"/></svg>格机打手 / 上传打手：命中即暂停，自动重开再停，连续两次直接停用</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 5 5L20 7"/></svg>摇一摇清理：摇四下前台后台一起清，先播竖屏动画，再报清掉几个</li>
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 5 5L20 7"/></svg>快捷键清场：音量减 + 电源键 2.5 秒等四种手势，撤销所有第三方应用的运行状态</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 5 5L20 7"/></svg>暴力模式：命中直接卸载，不弹确认；系统应用 / 桌面 / 输入法永不卸载</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 5 5L20 7"/></svg>快捷键清场：音量减 + 电源键 2.5 秒等四种手势，撤销所有第三方应用的运行状态</li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 5 5L20 7"/></svg>暴力模式：命中直接卸载，不弹确认；系统应用 / 桌面 / 输入法永不卸载</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 5 5L20 7"/></svg>防被关闭：每分钟闹钟 + JobScheduler 双心跳、无障碍自动补回、可选设备管理器防卸载</li>
           </ul>
           <a class="more" href="#download">下载 APK <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m0 0-5-5m5 5-5 5"/></svg></a>
@@ -413,10 +488,10 @@ html { scroll-behavior: auto; }
             <div class="plat-title">
               <span class="plat-badge" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M9 20h6M12 16v4"/></svg>
-</span>
+              </span>
               <h3>Full Computer Interception</h3>
             </div>
-            <span class="plat-ver">v1.0.0</span>
+<span class="plat-ver">v1.0.0</span>
           </div>
           <div class="plat-ver">Windows x64 · 便携免安装 · 110 MB</div>
           <ul>
@@ -757,7 +832,7 @@ html { scroll-behavior: auto; }
     <div class="wrap">
       <div class="section-head">
         <h2>下载</h2>
-        <p>四个文件存放在云空间，公开可读，链接长期有效、不会过期</p>
+        <p>五个文件存放在云空间，公开可读，链接长期有效、不会过期 · <b>全部免费，不要向任何人付款购买</b></p>
       </div>
 
       <div class="dl-list">
@@ -800,10 +875,10 @@ html { scroll-behavior: auto; }
             <small>Android-interceptor-1.0.35-source.zip</small>
           </div>
           <div class="dl-meta">
-            <span>v1.0.35 · 791 KB</span>
-            <span>SHA-256 3272c52b273f39cd…</span>
+            <span>v1.0.35 · 809 KB</span>
+            <span>SHA-256 b581df8892c96664…</span>
           </div>
-          <div class="dl-actions"><a class="dl-btn" href="https://my.feishu.cn/file/CjD9bwbVhoHAecxf3oTcnkBz68N" download>下载源码</a><button class="copy" data-url="https://my.feishu.cn/file/CjD9bwbVhoHAecxf3oTcnkBz68N">复制链接</button></div>
+          <div class="dl-actions"><a class="dl-btn" href="https://my.feishu.cn/file/TyjrbNFpFoFo8Sx1uVccfti66Hd" download>下载源码</a><button class="copy" data-url="https://my.feishu.cn/file/TyjrbNFpFoFo8Sx1uVccfti66Hd">复制链接</button></div>
 </div>
 
         <div class="dl-item">
@@ -820,13 +895,39 @@ html { scroll-behavior: auto; }
           </div>
           <div class="dl-actions"><a class="dl-btn" href="https://my.feishu.cn/file/GXneb4XmwoBnAgx1Q14cVzWSnGg" download>下载源码</a><button class="copy" data-url="https://my.feishu.cn/file/GXneb4XmwoBnAgx1Q14cVzWSnGg">复制链接</button></div>
         </div>
+
+        <div class="dl-item">
+          <div class="dl-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v5h5"/><path d="m10 13 2 2-2 2"/></svg>
+</div>
+          <div class="dl-text">
+            <b>App 内嵌验证页 · 无验证版</b>
+            <small>captcha-app-page.zip（captcha.html + 使用说明.txt）</small>
+          </div>
+          <div class="dl-meta">
+            <span>30 KB · 作者提供</span>
+            <span>SHA-256 57ed6c2393324024…</span>
+          </div>
+          <div class="dl-actions"><a class="dl-btn" href="https://my.feishu.cn/file/H1QBbLsJaovEW3xm6eucHRKD6PH" download>下载 ZIP</a><button class="copy" data-url="https://my.feishu.cn/file/H1QBbLsJaovEW3xm6eucHRKD6PH">复制链接</button></div>
+        </div>
       </div>
 
       <p class="dl-note">
-        四个地址是云空间文件链接，不随会话过期，只要文件不删就一直能下；打开后点右上角下载按钮即可。APK 已用项目密钥签名，可直接安装；Windows 包解压即用。校验可用 <b>certutil -hashfile 文件 SHA256</b> 对比上面的前缀。
+        五个地址都是云空间文件链接，不随会话过期，只要文件不删就一直能下；打开后点右上角下载按钮即可。APK 已用项目密钥签名，可直接安装；Windows 包解压即用。校验可用 <b>certutil -hashfile 文件 SHA256</b> 对比上面的前缀。
       </p>
+
+      <div class="tip-card">
+        <h4>提示 · 最后那个 ZIP 只给 App 用，浏览器里打开看不出效果 <span class="badge">作者说明</span></h4>
+        <ol>
+          <li>解压后把 <code>captcha.html</code> 覆盖到应用里同一份页面的原位置（保持原文件名），重新打包安装即可。</li>
+          <li>App 内打开会<b>跳过前 7 关</b>，直接落在最后一关「机型比对 + 激活码」；激活码点一下自动填入，60 秒内点「确认激活系统」，成功后照旧回调 <code>Bridge.onActivated()</code> 放行原生层。</li>
+<li>在电脑浏览器里双击打开<b>不会生效</b>：没有 App 环境（UA 含 <code>; wv)</code> 或 <code>window.Bridge</code>）就不放行，页面会停在最后一步等你输码。这是刻意设计，不是坏页。</li>
+          <li>页面不联网、不上报、不写 cookie，状态只在内存里；<b>只用于你自己的应用</b>，不要塞进别人的 App。</li>
+        </ol>
+        <p class="tip-foot">前 7 关的界面与判定代码仍完整保留在这份文件里，只是不再逐关进入——需要恢复严格模式时，换回官方源码包里那份同名页面就行。</p>
+      </div>
     </div>
-</section>
+  </section>
 
   <!-- ========== 源码 ========== -->
   <section class="section" id="source">
@@ -844,9 +945,10 @@ html { scroll-behavior: auto; }
             需补：pinyin.db（22 MB，词源见包内说明）<br />
             需补：assets/sherpa/ 语音模型（190 MB）<br />
             需补：jniLibs 四个 .so（52 MB）<br />
-            签名密钥未随包提供
+            签名密钥未随包提供<br />
+            随包 LICENSE.txt / NOTICE.txt：仅供学习与自用，禁止二次分发与商用，禁止锁机类用途；二改须保留署名
           </div>
-          <a class="link" href="https://my.feishu.cn/file/CjD9bwbVhoHAecxf3oTcnkBz68N">下载源码包（791 KB）</a>
+<a class="link" href="https://my.feishu.cn/file/TyjrbNFpFoFo8Sx1uVccfti66Hd">下载源码包（809 KB）</a>
         </div>
         <div class="src">
           <h3>Full Computer Interception 源码</h3>
@@ -855,7 +957,7 @@ html { scroll-behavior: auto; }
             依赖：electron、resedit（仅打包用）<br />
             打包：electron win32-x64 + scripts/brand-exe.js<br />
             许可证：随包提供，商用请先联系作者
-</div>
+          </div>
           <a class="link" href="https://my.feishu.cn/file/GXneb4XmwoBnAgx1Q14cVzWSnGg">下载源码包（139 KB）</a>
         </div>
       </div>
@@ -872,6 +974,10 @@ html { scroll-behavior: auto; }
 
       <div class="faq">
         <div>
+          <details open>
+            <summary>这软件要花钱买吗？网上卖的激活码是真的吗？<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></summary>
+<p><b>完全免费，不存在任何付费版本。</b>没有激活码、卡密、序列号、会员和「永久授权」，也没有授权经销商。闲鱼、淘宝、拼多多、各类软件库里标价出售的、代装的、声称破解的都是假的，付款拿不到任何可用授权，属于诈骗；遇到了请申请退款并举报卖家。官方下载只有本页这一处。</p>
+          </details>
           <details>
             <summary>Windows 版为什么需要管理员？<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></summary>
             <p>hosts 文件在系统目录，普通账户没有写权限。软件会检测权限并在左下角给「以管理员身份重启」按钮，也可以直接右键 exe 选「以管理员身份运行」。</p>
@@ -881,9 +987,9 @@ html { scroll-behavior: auto; }
             <p>会。exe 没有代码签名证书，Windows 会对新下载的可执行文件提示风险，点「更多信息 → 仍要运行」即可，也可用 SHA-256 核对文件。</p>
           </details>
           <details>
-<summary>hosts 拦截会影响正常上网吗？<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></summary>
+            <summary>hosts 拦截会影响正常上网吗？<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></summary>
             <p>只把列出的域名解析到 0.0.0.0，其它域名正常解析，不接管流量、不装驱动。误伤可以只勾一类，或从自定义列表移除；任何一次写入都能从备份还原。</p>
-          </details>
+</details>
         </div>
         <div>
           <details>
@@ -896,7 +1002,7 @@ html { scroll-behavior: auto; }
           </details>
           <details>
             <summary>怎么彻底卸载？<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></summary>
-<p>Windows 版先在软件里点「清除拦截」还原 hosts，再删整个文件夹。Android 版卸载前建议先关闭 VPN 拦截与输入法。</p>
+            <p>Windows 版先在软件里点「清除拦截」还原 hosts，再删整个文件夹。Android 版卸载前建议先关闭 VPN 拦截与输入法。</p>
           </details>
         </div>
       </div>
@@ -907,10 +1013,10 @@ html { scroll-behavior: auto; }
 <footer>
   <div class="wrap">
     <div class="foot-top">
-      <div class="foot-brand">
+<div class="foot-brand">
         <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JKAtbtgjYogoHxx8JmscBg5mnDh" alt="" />
         <div>
-          <b>×共生科技和惜依制作出品</b>
+          <b>×共生科技</b>
           <span>Android interceptor · Full Computer Interception</span>
         </div>
       </div>
@@ -934,10 +1040,10 @@ html { scroll-behavior: auto; }
   tabs.forEach((tab) => {
     tab.addEventListener('click', () => {
       tabs.forEach((t) => { t.classList.remove('active'); t.setAttribute('aria-selected', 'false'); });
-tab.classList.add('active');
+      tab.classList.add('active');
       tab.setAttribute('aria-selected', 'true');
       document.getElementById('tab-android').hidden = tab.dataset.tab !== 'android';
-      document.getElementById('tab-win').hidden = tab.dataset.tab !== 'win';
+document.getElementById('tab-win').hidden = tab.dataset.tab !== 'win';
     });
   });
 
